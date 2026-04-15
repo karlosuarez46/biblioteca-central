@@ -6,8 +6,7 @@
 -- =====================================================
 
 -- 10.1 Calcular el total de copias disponibles para cada categoría
-SELECT 
-    '=== 10.1 Copias disponibles por categoría ===' AS Consulta;
+
 
 SELECT 
     bc.CategoryName,
@@ -16,9 +15,10 @@ FROM BookCategories bc
 LEFT JOIN Books b ON bc.CategoryID = b.CategoryID
 GROUP BY bc.CategoryID, bc.CategoryName;
 
+
+
 -- 10.2 Encontrar el número total de libros prestados por cada usuario
-SELECT 
-    '=== 10.2 Libros prestados por usuario ===' AS Consulta;
+
 
 SELECT 
     u.FirstName,

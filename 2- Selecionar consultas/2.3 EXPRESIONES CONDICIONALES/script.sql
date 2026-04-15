@@ -4,8 +4,6 @@
 
 -- 3.1 Mostrar un listado de todos los libros con un estado: 
 -- "Disponible" si AvailableCopies > 0, o "Agotado" si no hay copias
-SELECT 
-    '=== 3.1 Estado de disponibilidad de libros ===' AS Consulta;
 
 SELECT 
     Title,
@@ -19,8 +17,6 @@ FROM Books;
 
 -- 3.2 Mostrar los usuarios y clasifícalos como "Activo" 
 -- si tienen libros prestados y "Sin actividad" si no
-SELECT 
-    '=== 3.2 Clasificación de usuarios por actividad ===' AS Consulta;
 
 SELECT 
     u.FirstName,

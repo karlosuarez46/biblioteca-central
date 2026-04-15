@@ -6,8 +6,7 @@
 
 -- 9.1 Calcular el número de días que han pasado desde 
 -- que se reservó cada libro
-SELECT 
-    '=== 9.1 Días transcurridos desde reserva ===' AS Consulta;
+
 
 SELECT 
     r.ReservationID,
@@ -22,8 +21,7 @@ INNER JOIN Users u ON r.UserID = u.UserID;
 
 -- 9.2 Mostrar los préstamos que están pendientes de 
 -- devolución (ReturnDate es NULL)
-SELECT 
-    '=== 9.2 Préstamos pendientes de devolución ===' AS Consulta;
+
 
 SELECT 
     l.LoanID,

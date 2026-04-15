@@ -3,8 +3,7 @@
 -- =====================================================
 
 -- 4.1 Encontrar las categorías con más de 3 libros
-SELECT 
-    '=== 4.1 Categorías con más de 3 libros ===' AS Consulta;
+
 
 SELECT 
     bc.CategoryName,
@@ -15,8 +14,6 @@ GROUP BY bc.CategoryID, bc.CategoryName
 HAVING COUNT(b.BookID) > 3;
 
 -- 4.2 Mostrar los usuarios que tienen más de 2 libros reservados
-SELECT 
-    '=== 4.2 Usuarios con más de 2 reservas ===' AS Consulta;
 
 SELECT 
     u.FirstName,
